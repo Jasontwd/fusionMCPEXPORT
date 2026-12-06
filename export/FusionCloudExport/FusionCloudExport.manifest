@@ -1,0 +1,8 @@
+{
+  "autodeskProduct": "Fusion",
+  "type": "script",
+  "author": "fusionMCPEXPORT",
+  "description": {"": "Mirror all Fusion cloud hubs/projects/folders/files to local disk (STEP + f3d)"},
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}
